@@ -37,7 +37,8 @@ See [Distributed economic infrastructure](../overview/economic-infrastructure.md
 - In which region, with which anchor operator, and on which hub hardware does the home automation pilot start?
 - Which financing route comes first: private agreements between known parties only, or a licensed partner platform for public offers, and in which jurisdiction?
 - What minimum number of distinct sources must a (region, category, period) cell have before a demand aggregate is published, and who may run demand indexers?
-- Distribution (ADR-0012, Proposed): which mechanism lets AGPL apps with outside contributions ship through app stores (AGPL section 7 additional permission or a contributor agreement)? Which legal entity holds the store accounts? Main F-Droid repository or a project-run one first? Does Google's Android developer verification for sideloaded apps apply in Brazil when the first Android release ships?
+- Distribution and licensing (ADR-0012, ADR-0013): which mechanism lets AGPL apps with outside contributions ship through app stores (narrow AGPL section 7 permission, holding outside app contributions, or a contributor agreement)? Should the node binary and `alkaest-brain` move to AGPL while `alkaest-core` stays permissive? Does Google's Android developer verification for sideloaded apps apply in Brazil when the first Android release ships?
+- Stewardship (ADR-0013): founding members, seat, statute and tax status of the non-profit association; the founder's provisional-steward commitment; trademark registration.
 - Which module RFC follows RFC-0006: assets/node policy, the dispatch and maintenance-plan amendment to RFC-0007, demand, or blueprint?
 
 ## Token and multi-project governance (resolve before any issuance)

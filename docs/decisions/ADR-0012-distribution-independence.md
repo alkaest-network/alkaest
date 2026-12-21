@@ -1,6 +1,6 @@
 # ADR-0012 - Distribution Independence
 
-**Status:** Proposed
+**Status:** Accepted (2026-12-21); open questions 2 and 3 decided by ADR-0013
 **Date:** 2026-12-21
 **Decision Type:** Product, Operations and Governance
 **Related:** ADR-0005 (cross-platform app), ADR-0006 (treasury and maintainer agent), ADR-0010 (decentralized source and site hosting), ADR-0011 (product family), RFC-0014, [long-term continuity requirements](../research/long-term-continuity-requirements.md), [product ecosystem](../overview/product-ecosystem.md)
@@ -90,6 +90,9 @@ Distribution costs (store memberships, signing and build infrastructure, notariz
 
 ## Open questions
 
-1. **App-store exception for AGPL.** Which mechanism lets the project ship third-party contributions through stores: an additional permission under AGPL section 7 in the app repository, accepted by every contributor (recommended, keeps rights distributed), or a contributor licence agreement (concentrates rights)? Needs legal review before the first outside contribution to the app.
-2. **Publishing entity.** Which legal entity holds the store accounts: the founder's company at first, a foundation, or a cooperative?
-3. **F-Droid route:** the main F-Droid repository (independent builds, stricter rules) or a project-run F-Droid repository first?
+1. **App stores and AGPL.** Still open: see [LICENSING.md](../../LICENSING.md) open item 2. ADR-0013 rejects a broad licence exception and adopts the DCO; a narrow permission limited to store distribution, or holding outside contributions to the app, remain the options. Needs legal review before the first outside contribution to the app.
+
+## Decided by ADR-0013
+
+* **Publishing entity:** a non-profit civil association, with the founder as provisional steward under a written transfer commitment ([governance and stewardship](../overview/governance-and-stewardship.md)).
+* **F-Droid route:** official F-Droid first; a project-run repository only when needed ([distribution strategy](../operations/distribution-strategy.md)).
