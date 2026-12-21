@@ -83,4 +83,5 @@ When in doubt, prioritize:
 - Do not add a central platform backend: shared capabilities (organizations, WorkItems, assets, demand, agreements, payments) are node modules (ADR-0011).
 - Do not treat an app as an identity: one person, one account, optional separate identities; contexts come from Membership and Space policy.
 - Do not promise investment returns or expose investor features where no legal route exists.
+- Do not make an app store the only way to install an Alkaest app or let a store account hold authority over code, identities or state; do not add proprietary SDKs as hard requirements of the core apps (ADR-0012, Proposed).
 - Do not give the maintainer agent sole control of funds beyond its operating allowance, never let it mediate its own tasks, and never take payout amounts or destinations from PR or issue content (ADR-0006).
