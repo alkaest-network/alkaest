@@ -1,5 +1,7 @@
 # Chatbot-to-Network Strategy
 
+> **Amended 2026-12-21 by [ADR-0011](../decisions/ADR-0011-layer-thesis-product-family-and-home-automation-pilot.md).** Alkaest Chatbot is no longer the strategic wedge: WhatsApp scheduling is a crowded market and does not demonstrate the project's thesis. It remains an offered service and becomes a channel of Alkaest Business (for example, booking installation and maintenance visits in the open home automation pilot). The privacy, backend-gate, and protocol-boundary rules in this document stay in force. Where the text below calls the chatbot "the commercial wedge", read it as the historical plan. The current strategy is in [Distributed economic infrastructure](economic-infrastructure.md) and the [Product ecosystem](product-ecosystem.md).
+
 ## Purpose
 
 This document connects the Alkaest Chatbot business path with the long-term Alkaest protocol vision.
@@ -407,6 +409,8 @@ Move only durable coordination concepts into RFCs.
 ---
 
 ## Updated North Star
+
+> Superseded as strategy by ADR-0011; kept for history. The chatbot remains a revenue service.
 
 Alkaest should start by solving a real coordination problem for real local businesses.
 

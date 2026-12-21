@@ -145,3 +145,31 @@ This may apply to requesters, workers, validators, or mediators depending on fut
 ## Blockchain Anchoring
 
 An external timestamp commitment that binds a digest of off-chain protocol records to a blockchain without storing those records on-chain. Alkaest requires Bitcoin settlement references and periodic treasury-log anchors for live treasury operation (ADR-0007); anchors are not used as general protocol consensus or state validation (ADR-0003).
+
+## Product and economic terms
+
+The terms below come from [Distributed economic infrastructure](economic-infrastructure.md). They are product vocabulary, not protocol primitives: each maps onto Spaces, Objects, Events, Decisions, and Evidence through a module that still has to be specified.
+
+### Anchor Operator
+
+An entrepreneur or company that opens a real operation in a region and runs it on Alkaest, giving the network its first demand, professionals, and evidence there.
+
+### Demand Signal
+
+A record that someone needs something in a region, with an evidence level from 1 (search or interest) to 6 (economically sustainable operation). Raw signals stay private; only aggregates are published.
+
+### Opportunity
+
+A proposal, with cited demand evidence and a solution candidate, that a region could support a new operation.
+
+### Business Blueprint
+
+A versioned package describing how to run an operation: method (procedures, equipment, open technologies, training) and regional parameters (economics, legal requirements). Its status (piloted, proven, replicated) is computed from performance records, not declared.
+
+### Operation
+
+A running business unit, represented by its own Space, linked to the blueprint version it follows and to any financing and transfer agreements.
+
+### Performance Record
+
+Periodic Evidence about an operation's results, with each figure labeled by provenance (operator-reported, accounting-integrated, payment-verified).
