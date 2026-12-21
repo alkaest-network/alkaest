@@ -46,17 +46,20 @@ Missing RFC numbers are intentional gaps, not specifications. Do not create numb
 
 ## Architecture decisions
 
-- [Decision index](decisions/README.md) — status and open boundary of ADR-0001 through ADR-0012.
+- [Decision index](decisions/README.md) — status and open boundary of ADR-0001 through ADR-0013.
 - [ADR-0009 — Resource-Aware Node Capacity and Deployment](decisions/ADR-0009-resource-aware-capacity-and-deployment.md) — Proposed; no Kubernetes dependency in the protocol or MVP
 - [ADR-0010 — Decentralized Source and Site Hosting](decisions/ADR-0010-decentralized-source-and-site-hosting.md) — Accepted; Radicle is the canonical forge for code, patches and paid work, GitHub a mirror; [seed node over Tor](operations/radicle-seed-node.md)
 - [ADR-0011 — Layer Thesis, Product Family, and Open Home Automation Pilot](decisions/ADR-0011-layer-thesis-product-family-and-home-automation-pilot.md) — Accepted; chatbot becomes a service rather than the wedge
-- [ADR-0012 — Distribution Independence](decisions/ADR-0012-distribution-independence.md) — Proposed; app stores are convenience channels, never the only way to get Alkaest
+- [ADR-0012 — Distribution Independence](decisions/ADR-0012-distribution-independence.md) — Accepted; app stores are convenience channels, never the only way to get Alkaest
+- [ADR-0013 — Licensing, Contributions, and Stewardship](decisions/ADR-0013-licensing-contributions-and-stewardship.md) — Accepted; AGPL for apps and services, DCO, non-profit association as steward; see the [licensing policy](../LICENSING.md), [governance and stewardship](overview/governance-and-stewardship.md) and [distribution strategy](operations/distribution-strategy.md)
 
 ## Overview and handoff
 
 - [Roadmap](overview/roadmap.md)
 - [Distributed economic infrastructure](overview/economic-infrastructure.md)
 - [Product ecosystem](overview/product-ecosystem.md)
+- [Governance and stewardship](overview/governance-and-stewardship.md)
+- [Distribution strategy](operations/distribution-strategy.md)
 - [Network rollout plan](overview/network-rollout-plan.md)
 - [Alkaest Search](overview/alkaest-search.md)
 - [Chatbot-to-Network strategy](overview/chatbot-to-network-strategy.md)

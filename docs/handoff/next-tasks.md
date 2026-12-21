@@ -66,6 +66,14 @@ This list is ordered by dependency. Do not start token issuance, reputation-weig
 31. Choose the pilot region, anchor operator, and hub hardware; interview installers, electricians, and AC technicians.
 32. Rewrite the [contributor page](https://alkaest-network.org/contribute/) around the thesis in plain language.
 
+## Opening the repositories (ADR-0012, ADR-0013)
+
+33. Rewrite the two alkaest-chatbot commits that carry a personal work email before the repository becomes public; run a secret scanner (for example gitleaks) over every repository's history.
+34. Add the DCO sign-off check to each repository and state `AGPL-3.0-or-later` in the READMEs of the AGPL repositories.
+35. Decide the app-store mechanism for AGPL apps with legal advice, and whether to relicense the node binary and `alkaest-brain`.
+36. Write the provisional-steward transfer commitment; start the association's statute; keep the institutional asset inventory current.
+37. Make Android release builds reproducible and prepare the official F-Droid recipe; check Google's developer verification status for Brazil.
+
 ## Chatbot-backed service network validation
 
 26. Specify and test the [service-domain backend gate](../overview/network-rollout-plan.md#service-domain-backend-gate) before building a protocol/reputation frontend: isolated provider Spaces, synthetic data first, consent and privacy controls before real records, deterministic multi-node replay, and explicit provenance for provider completion versus customer-signed or relayed feedback. Keep RFC-0006's reputation launch gate in force.

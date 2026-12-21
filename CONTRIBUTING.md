@@ -13,15 +13,15 @@ This repository is the public home for protocol specifications, decisions, resea
 | Area | Repository | Contribution notes |
 |---|---|---|
 | Protocol, RFCs, ADRs, research, and documentation | [alkaest](https://github.com/alkaest-network/alkaest) | Public. Documentation changes can be proposed directly here; no build setup is required. |
-| Agent definitions and reusable development guides | [alkaest-ai](https://github.com/alkaest-network/alkaest-ai) | Public repository. Its `main` branch has no `LICENSE` file as of 2026-10-19; clarify licensing before contributing or reusing material. |
+| Agent definitions and reusable development guides | [alkaest-ai](https://github.com/alkaest-network/alkaest-ai) | Public repository. AGPL-3.0-or-later (adopted 2026-12-21, see [LICENSING.md](LICENSING.md)). |
 | Rust node and protocol core | [alkaest-node](https://github.com/alkaest-network/alkaest-node) | Private repository; request access from a maintainer. Includes an MIT `LICENSE`. |
-| Flutter app | [alkaest-app](https://github.com/alkaest-network/alkaest-app) | Private repository; request access from a maintainer. No top-level `LICENSE` is present; clarify licensing before contributing or reusing code. |
+| Flutter app | [alkaest-app](https://github.com/alkaest-network/alkaest-app) | Private repository; request access from a maintainer. AGPL-3.0-or-later (adopted 2026-12-21). Outside contributions wait until the app-store question in [LICENSING.md](LICENSING.md) is settled. |
 | Treasury Brain | [alkaest-brain](https://github.com/alkaest-network/alkaest-brain) | Private repository; request access from a maintainer. Includes an MIT `LICENSE`. |
-| WhatsApp scheduling product | [alkaest-chatbot](https://github.com/alkaest-network/alkaest-chatbot) | Private repository; request access from a maintainer. No top-level `LICENSE` is present; clarify licensing before contributing or reusing code. |
+| WhatsApp scheduling product | [alkaest-chatbot](https://github.com/alkaest-network/alkaest-chatbot) | Private repository; request access from a maintainer. AGPL-3.0-or-later (adopted 2026-12-21). |
 
 Repository visibility and access can change. The app, node, Brain, and chatbot repositories are private, so access is by invitation from a maintainer. Do not post credentials or private repository content here. The protocol specifications remain the public place to raise design questions and propose cross-project changes.
 
-Each repository has its own license. Do not assume this repository's MIT license applies to companion projects. As of 2026-10-19, `alkaest-ai`, `alkaest-app`, and `alkaest-chatbot` have no top-level license file; clarify licensing before contributing to or reusing those projects.
+Each repository has its own license; [LICENSING.md](LICENSING.md) lists them. Do not assume this repository's MIT license applies to companion projects.
 
 ## Good first contributions
 
@@ -105,9 +105,11 @@ Alkaest is early-stage. Some architecture and economic mechanisms remain open qu
 
 Security concerns should not be posted with exploit details in public issues. Follow [SECURITY.md](SECURITY.md) for the private reporting route; the RFC review form accepts design-level threat analysis only.
 
-## License
+## License and sign-off
 
-By submitting a contribution, you agree that it may be distributed under the license in the relevant repository. Please do not submit material you do not have the right to contribute. See the repository's [LICENSE](LICENSE) for the applicable terms.
+By submitting a contribution, you agree that it may be distributed under the license in the relevant repository. Please do not submit material you do not have the right to contribute. See the repository's [LICENSE](LICENSE) and the [licensing policy](LICENSING.md).
+
+Every commit must be signed off under the [Developer Certificate of Origin 1.1](https://developercertificate.org/): commit with `git commit -s`, which adds a `Signed-off-by: Your Name <email>` line. You keep the copyright to your work; Alkaest does not ask for copyright assignment.
 
 ## Thank you
 

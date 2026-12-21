@@ -179,7 +179,7 @@ The order follows the home automation pilot (see [economic infrastructure §12](
 
 Reputation display stays behind RFC-0006 in every phase.
 
-**Distribution.** App stores are convenience channels, never the only way to install Alkaest: every app also ships as a signed, verifiable download (APK, F-Droid, desktop) or works as a web app, and publishing can be transferred ([ADR-0012](../decisions/ADR-0012-distribution-independence.md), Proposed).
+**Distribution.** App stores are convenience channels, never the only way to install Alkaest: every app also ships as a signed, verifiable download (APK, F-Droid, desktop) or works as a web app, and publishing can be transferred ([ADR-0012](../decisions/ADR-0012-distribution-independence.md)).
 
 **Code and binaries.** All apps share one Flutter codebase with `alkaest-core` through `flutter_rust_bridge` (ADR-0005). In phase 1, Alkaest and Business share most code; Pro starts as a profile and becomes its own binary when its workflows justify it. Suggested layout in `alkaest-app` (not a decision): `lib/node/` (shared client, exists), `lib/apps/{consumer,pro,business}/`, build flavors per binary. The Node is packaged from `alkaest-node`, with a Home Assistant add-on as the first new package.
 
