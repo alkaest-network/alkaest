@@ -79,6 +79,7 @@ Missing RFC numbers are intentional gaps, not specifications. Do not create numb
 
 - [Contributor page](https://alkaest-network.org/contribute/) — source in [`site/contribute/`](../site/contribute/index.html)
 - [Contribution guide](../CONTRIBUTING.md)
+- [AI-assisted contributions policy](../AI_POLICY.md)
 - [Code of Conduct](../CODE_OF_CONDUCT.md)
 - [Security policy](../SECURITY.md)
 - [Open issues](https://github.com/alkaest-network/alkaest/issues)

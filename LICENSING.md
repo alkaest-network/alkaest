@@ -24,7 +24,7 @@ The `LICENSE` file in each AGPL repository is the unmodified AGPL-3.0 text. The 
 
 ## Contributions: Developer Certificate of Origin
 
-Every commit to an Alkaest repository must carry a `Signed-off-by:` line (`git commit -s`), certifying the [Developer Certificate of Origin 1.1](https://developercertificate.org/): the contributor has the right to submit the work under the repository's licence. The DCO records the legitimacy of a contribution; unlike a contributor licence agreement, it grants the project no extra rights.
+Every commit to an Alkaest repository must carry a `Signed-off-by:` line (`git commit -s`), certifying the [Developer Certificate of Origin 1.1](https://developercertificate.org/): the contributor has the right to submit the work under the repository's licence. The DCO records the legitimacy of a contribution; unlike a contributor licence agreement, it grants the project no extra rights. Only a human can sign off; AI agents never add the line ([AI_POLICY.md](AI_POLICY.md)).
 
 ## Commercial licensing
 

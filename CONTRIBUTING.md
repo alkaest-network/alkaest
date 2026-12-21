@@ -111,6 +111,8 @@ By submitting a contribution, you agree that it may be distributed under the lic
 
 Every commit must be signed off under the [Developer Certificate of Origin 1.1](https://developercertificate.org/): commit with `git commit -s`, which adds a `Signed-off-by: Your Name <email>` line. You keep the copyright to your work; Alkaest does not ask for copyright assignment.
 
+AI tools are welcome under the [AI-assisted contributions policy](AI_POLICY.md): disclose material AI help with an `Assisted-by: <tool>:<model-id>` trailer, never list an AI as co-author, and add the `Signed-off-by` yourself after reviewing the change. An AI agent must never add it for you.
+
 ## Thank you
 
 Every precise question, careful review, bug report, and well-scoped patch helps turn Alkaest from an idea into a protocol people can inspect and use. Thank you for helping build it in the open.
