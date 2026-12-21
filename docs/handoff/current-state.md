@@ -1,13 +1,14 @@
 # Current State
 
-**As of:** 2026-10-22
+**As of:** 2026-12-21
 **Repository maturity:** documentation and architecture planning, plus an offline treasury decision prototype; no protocol or Bitcoin settlement implementation is present in this repository.
 
 ## Product and protocol direction
 
 - Alkaest is a protocol-first project; the initial domain is open-source development coordination.
 - Desktop Standard node is the first implementation target; architecture should support Light, Standard, and Service profiles (ADR-0001, ADR-0003, ADR-0005).
-- Alkaest Chatbot is a commercial bootstrap product and future source of service-domain learning. It is not the protocol core (ADR-0002).
+- ADR-0011 (accepted 2026-12-21) sets the strategy: Alkaest is coordination infrastructure so open-source software and open hardware can offer the experience of a paid product (the layer thesis). The first full-loop experiment is open home automation. The product family is Alkaest, Pro, Business, Node, and the Opportunities module, with no central backend. See [economic infrastructure](../overview/economic-infrastructure.md) and [product ecosystem](../overview/product-ecosystem.md).
+- Alkaest Chatbot is in production as a service and becomes a channel of Alkaest Business; it is no longer the strategic wedge (ADR-0011 amends ADR-0002). It is not the protocol core.
 - ADR-0002 now selects the official WhatsApp Business Platform API for production and usage-based billing per provider; exact Alkaest margin, billing period, payment method, and WABA ownership remain undecided.
 - The long-term adoption path now includes both coordinated demand brought by operators/teams and direct WorkItem discovery by individual contributors; this is a future expansion direction, not an MVP promise. See [vision](../overview/vision.md#market-participation-over-time) and [roadmap](../overview/roadmap.md).
 - Long-term product vision includes an opt-in operating layer for independent professionals using replaceable open-source integrations and reports, plus project-scoped DAO-like governance for independent open-source projects. No specific tool, predictive feature, token, or global DAO model is selected.

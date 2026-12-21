@@ -57,6 +57,15 @@ This list is ordered by dependency. Do not start token issuance, reputation-weig
 24. Resolve RFC-0008's escrow/settlement and RFC-0013 dispute/appeal launch gates, resolving the dependencies listed in the [paid-work pilot cross-review](paid-work-cross-review.md). Keep the paid-work pilot valueless and internal.
 25. Cross-review the Draft RFC-0008/0013 texts with RFC-0003/0004/0005/0006/0014, then write conformance scenarios and tests before implementation. Do not activate real funds until the launch gates listed in the pilot design and roadmap are complete.
 
+## Open home automation pilot (ADR-0011)
+
+27. Package the Alkaest Node as a Home Assistant companion (add-on): local policy, summarized telemetry, maintenance signals, offline operation; tests first.
+28. Write the assets and access-grant module RFC (time-boxed, revocable grants; owner policy; fail closed).
+29. Draft the RFC-0007 amendment for dispatch (location window, travel time) and maintenance plans (usage-triggered recurring service).
+30. Write the home automation blueprint as a document: devices and firmware, procedures, costs, warranty and support terms, safety and certification requirements.
+31. Choose the pilot region, anchor operator, and hub hardware; interview installers, electricians, and AC technicians.
+32. Rewrite the [contributor page](https://alkaest-network.org/contribute/) around the thesis in plain language.
+
 ## Chatbot-backed service network validation
 
 26. Specify and test the [service-domain backend gate](../overview/network-rollout-plan.md#service-domain-backend-gate) before building a protocol/reputation frontend: isolated provider Spaces, synthetic data first, consent and privacy controls before real records, deterministic multi-node replay, and explicit provenance for provider completion versus customer-signed or relayed feedback. Keep RFC-0006's reputation launch gate in force.

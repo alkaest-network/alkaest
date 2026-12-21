@@ -5,6 +5,8 @@ This directory contains the living architecture and research record for Alkaest.
 ## Read in this order
 
 1. [Vision](overview/vision.md) — what Alkaest aims to become and what remains conceptual.
+   - [Distributed economic infrastructure](overview/economic-infrastructure.md) — the layer thesis, the three economic domains, anchor operators, demand discovery, Business Blueprints, financing, and the open home automation pilot.
+   - [Product ecosystem](overview/product-ecosystem.md) — the product family (Alkaest, Pro, Business, Node, Opportunities module), shared architecture, and progressive launch.
 2. [Current state](handoff/current-state.md) — what exists in this repository and the current maturity of each area.
 3. [Roadmap](overview/roadmap.md) — prioritized work and launch gates.
 4. [Glossary](overview/glossary.md) — stable protocol terms.
@@ -44,13 +46,16 @@ Missing RFC numbers are intentional gaps, not specifications. Do not create numb
 
 ## Architecture decisions
 
-- [Decision index](decisions/README.md) — status and open boundary of ADR-0001 through ADR-0010.
+- [Decision index](decisions/README.md) — status and open boundary of ADR-0001 through ADR-0011.
 - [ADR-0009 — Resource-Aware Node Capacity and Deployment](decisions/ADR-0009-resource-aware-capacity-and-deployment.md) — Proposed; no Kubernetes dependency in the protocol or MVP
 - [ADR-0010 — Decentralized Source and Site Hosting](decisions/ADR-0010-decentralized-source-and-site-hosting.md) — Accepted; Radicle is the canonical forge for code, patches and paid work, GitHub a mirror; [seed node over Tor](operations/radicle-seed-node.md)
+- [ADR-0011 — Layer Thesis, Product Family, and Open Home Automation Pilot](decisions/ADR-0011-layer-thesis-product-family-and-home-automation-pilot.md) — Accepted; chatbot becomes a service rather than the wedge
 
 ## Overview and handoff
 
 - [Roadmap](overview/roadmap.md)
+- [Distributed economic infrastructure](overview/economic-infrastructure.md)
+- [Product ecosystem](overview/product-ecosystem.md)
 - [Network rollout plan](overview/network-rollout-plan.md)
 - [Alkaest Search](overview/alkaest-search.md)
 - [Chatbot-to-Network strategy](overview/chatbot-to-network-strategy.md)

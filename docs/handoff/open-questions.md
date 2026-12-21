@@ -30,6 +30,15 @@ These are unresolved decisions, not implied defaults. Priority order follows the
 - What does the first paid-work pilot expose to contributors, and which operational decisions remain human-supervised?
 - Which future service workflow justifies onsite evidence, and should its initial assurance baseline be fresh in-app capture plus task-bound challenge, recipient co-signature, or a stronger independent checkpoint? See [mobile work evidence and location assurance](../research/mobile-work-evidence-and-location-assurance.md).
 
+## Economic infrastructure and applications
+
+See [Distributed economic infrastructure](../overview/economic-infrastructure.md#15-open-questions), [Product ecosystem](../overview/product-ecosystem.md#11-open-decisions), and [ADR-0011](../decisions/ADR-0011-layer-thesis-product-family-and-home-automation-pilot.md).
+
+- In which region, with which anchor operator, and on which hub hardware does the home automation pilot start?
+- Which financing route comes first: private agreements between known parties only, or a licensed partner platform for public offers, and in which jurisdiction?
+- What minimum number of distinct sources must a (region, category, period) cell have before a demand aggregate is published, and who may run demand indexers?
+- Which module RFC follows RFC-0006: assets/node policy, the dispatch and maintenance-plan amendment to RFC-0007, demand, or blueprint?
+
 ## Token and multi-project governance (resolve before any issuance)
 
 - What concrete utility and rights require an Alkaest-native transferable token?

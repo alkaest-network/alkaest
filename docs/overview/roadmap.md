@@ -10,6 +10,7 @@ Alkaest is currently a **documentation and architecture project** in this reposi
 
 - Desktop-first implementation, with future heterogeneous-node support (ADR-0001, ADR-0003, ADR-0005).
 - Generic protocol core; open-source development is the first workflow domain (RFC-0001–0003).
+- Strategy (ADR-0011): coordination infrastructure so open technology can offer the experience of a paid product. The first full-loop experiment is open home automation with an anchor installer and an Alkaest Node in each home; the product family is Alkaest, Pro, Business, Node, and the Opportunities module. Alkaest Chatbot remains a service and a channel of Business, no longer the wedge. See [economic infrastructure](economic-infrastructure.md) and [product ecosystem](product-ecosystem.md).
 - Canonical envelope/identity direction and deterministic event processing are described in RFC-0004/0005. Both have been cross-reviewed and have drafted known-answer vectors, but the vectors have not yet been exercised by any implementation.
 - Bitcoin is the current settlement and treasury audit direction; no Alkaest chain (ADR-0004, ADR-0007).
 - The founder intends initial paid contributor WorkItems to settle in BTC through Alkaest; contributors may independently trade BTC for fiat through Bisq if they choose. Bisq is not an Alkaest payout processor and conversion/liquidity is not guaranteed. Draft RFC-0008 selects on-chain BTC in `regtest` for initial conformance and defers Lightning; production profile, quote denomination, destination proof, and fees remain open. See [Bitcoin payout research](../research/bitcoin-payouts-and-bisq-conversion.md).
@@ -61,6 +62,10 @@ A prototype local node already exists in the private `alkaest-node` repository, 
 ### P3 — Multi-node and testnet validation
 
 Run independent nodes and verify byte-for-byte deterministic outcomes, treasury event commitments, recovery, and operational caps. Use `signet` for settlement/anchor experiments. Any token experiment must be valueless, non-transferable outside the test environment, and have no redemption or market promise.
+
+### P4a — Open home automation pilot (ADR-0011)
+
+Prerequisites, in order: Alkaest Node packaged as a Home Assistant companion (local policy, summarized telemetry, maintenance signals, offline operation); an assets and access-grant module RFC; a dispatch and maintenance-plan amendment to RFC-0007; an on-site evidence profile; the home automation blueprint as a document; the service-domain backend gate for bookings and visits. Product phase 1 is Business + Node + the consumer app's "my home" view, with Pro as a profile. Safety-critical devices (locks, alarms, gas) stay out of the pilot. Financing of the anchor operator is a private agreement after legal review; no public offer. See [economic infrastructure §12](economic-infrastructure.md#12-initial-experiment-open-home-automation).
 
 ### P4 — Product and network expansion
 

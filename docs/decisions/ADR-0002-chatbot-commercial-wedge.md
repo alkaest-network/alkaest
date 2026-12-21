@@ -4,6 +4,7 @@
 **Date:** 2026-04-25
 **Decision Type:** Product Strategy and Protocol Direction
 **Amended:** 2026-10-19 — production WhatsApp channel and usage-based customer billing
+**Amended by:** [ADR-0011](ADR-0011-layer-thesis-product-family-and-home-automation-pilot.md) (2026-12-21) — the chatbot remains an offered service and a channel of Alkaest Business, but is no longer the strategic wedge. The channel, billing, and protocol-boundary rules below stay in force.
 
 ---
 
