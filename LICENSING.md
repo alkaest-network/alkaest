@@ -15,7 +15,7 @@
 |---|---|---|---|
 | `alkaest` | Specifications, documentation, site, tools | MIT | In force |
 | `alkaest-app` | Flutter apps (Alkaest, Pro, Business) | AGPL-3.0-or-later | Adopted 2026-12-21 (app PR #2) |
-| `alkaest-chatbot` | WhatsApp channel service | AGPL-3.0-or-later | Adopted 2026-12-21 (chatbot PR #5) |
+| `alkaest-chatbot` | WhatsApp channel service | AGPL-3.0-or-later | Adopted 2026-12-21 (chatbot PR #1, repository recreated with clean history) |
 | `alkaest-ai` | Agent definitions and development guides | AGPL-3.0-or-later | Adopted 2026-12-21 (ai PR #1) |
 | `alkaest-node` | `alkaest-core` protocol library and the `alkaest` node binary | MIT | Open item 1 |
 | `alkaest-brain` | Planning agent (service) | MIT | Open item 1 |
