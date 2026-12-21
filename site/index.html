@@ -5,10 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Alkaest</title>
   <link rel="canonical" href="https://alkaest-network.org/contribute/">
-  <meta http-equiv="refresh" content="0; url=/contribute/">
-  <style>body{margin:0;padding:48px 16px;background:#080b14;color:#eaeaea;font:15px/1.6 system-ui,sans-serif;text-align:center}a{color:#d4af37}</style>
+  <link rel="alternate" hreflang="en" href="https://alkaest-network.org/contribute/">
+  <link rel="alternate" hreflang="pt-BR" href="https://alkaest-network.org/pt-BR/contribute/">
+  <link rel="alternate" hreflang="es" href="https://alkaest-network.org/es/contribute/">
+  <link rel="alternate" hreflang="eo" href="https://alkaest-network.org/eo/contribute/">
+  <link rel="alternate" hreflang="x-default" href="https://alkaest-network.org/contribute/">
+  <script>
+    // Send the visitor to the page in their browser's language; English otherwise.
+    (function () {
+      var pages = { pt: "/pt-BR/contribute/", es: "/es/contribute/", eo: "/eo/contribute/" };
+      var langs = navigator.languages || [navigator.language || "en"];
+      for (var i = 0; i < langs.length; i++) {
+        var code = String(langs[i]).toLowerCase().split("-")[0];
+        if (code === "en") break;
+        if (pages[code]) { location.replace(pages[code]); return; }
+      }
+      location.replace("/contribute/");
+    })();
+  </script>
+  <style>body{margin:0;padding:48px 16px;background:#080b14;color:#eaeaea;font:15px/1.6 system-ui,sans-serif;text-align:center}a{color:#d4af37;margin:0 8px}</style>
 </head>
 <body>
-  <p><a href="/contribute/">Continue to Alkaest</a></p>
+  <p><a href="/contribute/" lang="en">English</a><a href="/pt-BR/contribute/" lang="pt-BR">Português</a><a href="/es/contribute/" lang="es">Español</a><a href="/eo/contribute/" lang="eo">Esperanto</a></p>
 </body>
 </html>

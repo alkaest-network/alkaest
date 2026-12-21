@@ -245,6 +245,12 @@ Projects should be able to join, leave, or fork while keeping their own authorit
 
 ---
 
+## Distributed economic infrastructure
+
+The protocol is meant to carry a broader economy than software work. The thesis is that technologies which consolidate move into lower layers where open wins, and that open projects lack the functions of a company (financing, manufacturing, installation, support, warranty) more than they lack designs; Alkaest aims to make those functions distributed so open technology can offer the experience of a paid product. The economy spans Open Production, Autonomous Assets, and the Service Economy, connected by a loop that detects regional demand, packages proven operations as reproducible Business Blueprints, finances independent operators under terms fixed in advance, and replicates what works. Adoption starts with anchor operators who see a business opportunity, not a requirement to understand decentralization. See [Distributed economic infrastructure](economic-infrastructure.md) and the [product ecosystem](product-ecosystem.md); the first full-loop experiment proposed is open home automation (ADR-0011). Both are overview documents; they add no protocol rule and no launch authorization.
+
+---
+
 ## Long-term vision
 
 Over time, Alkaest aims to become a universal coordination layer for work.
